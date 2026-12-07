@@ -1,0 +1,1 @@
+We will learn how to handle files in python. Appending is one of the mode in file handling
